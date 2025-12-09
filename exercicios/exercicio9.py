@@ -66,8 +66,3 @@ while True:
         if i == 0:
             print("Senha bloqueada! Por favor, dirija-se a um dos nossos caixas!")
             break
-
-
-
-
-sssss
